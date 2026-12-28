@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#171321">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SHREE">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>SHREE – Your AI Companion</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="avatar">S</div>
+      <div class="identity"><strong>SHREE</strong><span>Your personal AI companion</span></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Settings">⚙</button>
+    </header>
+
+    <section class="welcome" id="welcome">
+      <div class="orb">♡</div>
+      <h1>Hi, I'm SHREE</h1>
+      <p>मैं यहाँ हूँ — बात करने, सुनने और तुम्हारा साथ देने के लिए।</p>
+      <div class="chips">
+        <button class="chip" data-prompt="आज मेरा दिन थोड़ा मुश्किल था।">आज का दिन कैसा रहा?</button>
+        <button class="chip" data-prompt="मुझसे प्यार से बात करो।">थोड़ी प्यारी बातें</button>
+        <button class="chip" data-prompt="मुझे कोई मज़ेदार बात सुनाओ।">कुछ मज़ेदार सुनाओ</button>
+      </div>
+    </section>
+
+    <section class="messages" id="messages" aria-live="polite"></section>
+
+    <div class="notice" id="notice">अभी Demo Mode है — AI जवाब जोड़ने के लिए इंटरनेट पर एक free AI service या अपना server कनेक्ट करना होगा।</div>
+
+    <form class="composer" id="chatForm">
+      <textarea id="messageInput" rows="1" placeholder="SHREE से कुछ भी कहो..." aria-label="Message"></textarea>
+      <button class="send" type="submit" aria-label="Send">➤</button>
+    </form>
+    <footer>SHREE 1.0 · तुम्हारी privacy, तुम्हारे control में</footer>
+  </main>
+
+  <dialog id="settings">
+    <div class="dialog-head"><h2>Settings</h2><button id="closeSettings" class="icon-btn">✕</button></div>
+    <p class="muted">यह शुरुआती संस्करण है। चैट अभी इसी डिवाइस पर सेव होती है।</p>
+    <label class="toggle"><input type="checkbox" id="memoryToggle" checked> इस डिवाइस पर चैट हिस्ट्री सेव करें</label>
+    <button class="danger" id="clearChat">चैट हिस्ट्री मिटाएँ</button>
+    <p class="small">कृपया पासवर्ड, बैंक जानकारी या बहुत निजी पहचान संबंधी जानकारी चैट में साझा न करें।</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
